@@ -9,8 +9,8 @@ Built as a Backend Development Capstone Project for **TechCrush**.
 
 ## Live Links
 
-- **Live API Base URL:** 
-- **Interactive Swagger Documentation:**
+- **Live API Base URL:** https://pocket-money-api-t7r2.onrender.com/
+- **Interactive Swagger Documentation:** https://pocket-money-api-t7r2.onrender.com/api-docs/
 
 ---
 

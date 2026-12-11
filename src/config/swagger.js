@@ -14,7 +14,7 @@ const options = {
         description: 'Local Development Server',
       },
       {
-        url: 'https://onrender.com',
+        url: 'https://pocket-money-api-t7r2.onrender.com/',
         description: 'Live Production Server (Render)',
       },
     ],
