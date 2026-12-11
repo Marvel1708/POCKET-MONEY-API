@@ -10,12 +10,12 @@ const options = {
     },
     servers: [
       {
-        url: 'http://localhost:5000',
-        description: 'Local Development Server',
-      },
-      {
         url: 'https://pocket-money-api-t7r2.onrender.com/',
         description: 'Live Production Server (Render)',
+      },
+      {
+        url: 'http://localhost:5000',
+        description: 'Local Development Server' ,
       },
     ],
     components: {
